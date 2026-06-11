@@ -1,0 +1,1 @@
+ We help restaurant managers allocate waiters more effectively and understand factors that influence tips.
